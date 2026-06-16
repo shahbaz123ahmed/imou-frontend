@@ -1,14 +1,28 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { products } from "@/data/productsData";
 
 const categories = ["All", "Indoor", "Outdoor", "Wire-Free", "Sensors", "Doorbell", "Accessories"];
 
-export default function ProductsPage() {
+function ProductsContent() {
   const [activeCategory, setActiveCategory] = useState("All");
+  const searchParams = useSearchParams();
+  const categoryParam = searchParams?.get("category");
+
+  useEffect(() => {
+    if (categoryParam) {
+      const matched = categories.find((c) => c.toLowerCase() === categoryParam.toLowerCase());
+      if (matched) {
+        setActiveCategory(matched);
+      }
+    } else {
+      setActiveCategory("All");
+    }
+  }, [categoryParam]);
 
   const filtered =
     activeCategory === "All"
@@ -155,5 +169,13 @@ export default function ProductsPage() {
         </div>
       </section>
     </>
+  );
+}
+
+export default function ProductsPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen flex items-center justify-center bg-white"><div className="w-8 h-8 border-4 border-amber-500 border-t-transparent rounded-full animate-spin"></div></div>}>
+      <ProductsContent />
+    </Suspense>
   );
 }

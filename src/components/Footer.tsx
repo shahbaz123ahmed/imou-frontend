@@ -48,10 +48,12 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-sm">
               {[
-                { label: "Help Center", href: "#" },
-                { label: "Warranty Info", href: "#" },
-                { label: "Returns & Refunds", href: "#" },
-                { label: "Firmware Updates", href: "#" },
+                { label: "Help Center", href: "/contact" },
+                { label: "Indoor Cameras", href: "/products?category=Indoor" },
+                { label: "Outdoor Cameras", href: "/products?category=Outdoor" },
+                { label: "Wire-Free Cameras", href: "/products?category=Wire-Free" },
+                { label: "Smart Sensors", href: "/products?category=Sensors" },
+                { label: "Video Doorbells", href: "/products?category=Doorbell" },
               ].map((link) => (
                 <li key={link.label}>
                   <a
