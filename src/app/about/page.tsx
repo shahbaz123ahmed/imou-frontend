@@ -203,12 +203,13 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/30 to-black/70 sm:bg-gradient-to-r sm:from-black/75 sm:via-black/40 sm:to-black/10" />
         {/* Mobile: heading bottom-left | Desktop: full left-aligned content */}
         <div className="absolute inset-0 flex flex-col justify-end sm:justify-center px-5 sm:px-16 md:px-24 pb-5 sm:pb-0 sm:pt-16">
-          <span className="hidden sm:inline-flex items-center gap-2 px-4 py-1.5 bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-bold rounded-full mb-5 tracking-widest uppercase w-fit">
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-bold rounded-full mb-5 tracking-widest uppercase w-fit">
             <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
-            Who We Are
+            WHO WE ARE
           </span>
-          <h1 className="text-lg sm:text-4xl md:text-5xl font-black text-white leading-tight mb-0 sm:mb-4 drop-shadow-lg">
-            Securing the world, <span className="text-amber-400">one home at a time.</span>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight mb-0 sm:mb-4 drop-shadow-lg">
+            Securing the world, <br className="block sm:hidden" />
+            <span className="text-amber-400">one home at a time.</span>
           </h1>
           <p className="hidden sm:block text-white/80 max-w-xl text-sm sm:text-base drop-shadow mt-2">
             Since 2012, imou has been building intelligent security products that protect what matters most. Today, 100 million users in 150+ countries trust us every single day.

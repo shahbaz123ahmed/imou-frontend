@@ -106,10 +106,10 @@ export default function ProtectPage() {
         <div className="absolute inset-0 flex flex-col justify-end sm:justify-center px-5 sm:px-16 md:px-24 pb-5 sm:pb-0 sm:pt-16">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-bold rounded-full mb-5 tracking-widest uppercase w-fit">
             <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
-            imou Protect
+            IMOU PROTECT
           </span>
-          <h1 className="text-lg sm:text-4xl md:text-5xl font-black text-white leading-tight mb-0 sm:mb-4 drop-shadow-lg">
-            Complete Security, <br className="hidden sm:inline" />
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight mb-0 sm:mb-4 drop-shadow-lg">
+            Complete Security, <br />
             <span className="text-amber-400">Zero Compromise.</span>
           </h1>
           <p className="hidden sm:block text-white/80 max-w-xl text-sm sm:text-base drop-shadow mt-2">

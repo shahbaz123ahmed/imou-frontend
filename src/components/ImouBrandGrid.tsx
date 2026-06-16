@@ -152,7 +152,7 @@ function GridTile({
     setGlareX((xVal / box.width) * 100);
     setGlareY((yVal / box.height) * 100);
 
-    if (item.type === "letter") {
+    if (item.type === "letter" && hoveredRow !== item.rowIdx) {
       setHoveredRow(item.rowIdx);
     }
   };
