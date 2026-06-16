@@ -52,8 +52,6 @@ export default function Footer() {
                 { label: "Indoor Cameras", href: "/products?category=Indoor" },
                 { label: "Outdoor Cameras", href: "/products?category=Outdoor" },
                 { label: "Wire-Free Cameras", href: "/products?category=Wire-Free" },
-                { label: "Smart Sensors", href: "/products?category=Sensors" },
-                { label: "Video Doorbells", href: "/products?category=Doorbell" },
               ].map((link) => (
                 <li key={link.label}>
                   <a
