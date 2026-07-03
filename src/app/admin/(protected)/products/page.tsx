@@ -925,7 +925,7 @@ export default function ProductsPage() {
           }
         >
           <div
-            className="bg-white rounded-t-2xl sm:rounded-xl shadow-2xl w-full sm:max-w-2xl max-h-[95vh] sm:max-h-[90vh] flex flex-col"
+            className="bg-white rounded-t-2xl sm:rounded-3xl shadow-2xl w-full max-w-[760px] max-h-[95vh] sm:max-h-[90vh] flex flex-col overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Drag indicator for mobile */}
@@ -949,7 +949,7 @@ export default function ProductsPage() {
             {(modal.mode === "create" || modal.mode === "edit") && (
               <form
                 onSubmit={handleSubmit}
-                className="flex flex-col flex-1"
+                className="flex flex-col flex-1 min-h-0"
               >
                 {/* Header */}
                 <div className="flex-shrink-0 px-5 sm:px-6 py-4 border-b border-gray-100 flex items-center justify-between">
